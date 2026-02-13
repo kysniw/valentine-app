@@ -45,7 +45,7 @@ export default function ValentineGame() {
             <button
               onClick={() => setAccepted(true)}
               className="fixed px-8 py-4 bg-green-500 hover:bg-green-600 text-white text-lg rounded-2xl shadow-xl transition"
-              style={{ left: "40%", top: "55%" }}
+              style={{ right: "10%", top: "55%" }}
             >
               Tak 🥰
             </button>
@@ -55,7 +55,7 @@ export default function ValentineGame() {
               onPointerEnter={moveRandom}
               onPointerDown={moveRandom} // mobile safety 😈
               className="fixed px-8 py-4 bg-red-500 hover:bg-red-600 text-white text-lg rounded-2xl shadow-xl transition"
-              style={{ left: "50%", top: "55%" }}
+              style={{ left: "10%", top: "55%" }}
             >
               Nie 😈
             </button>
